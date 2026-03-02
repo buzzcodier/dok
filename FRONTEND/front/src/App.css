@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.abnormal {
+  appearance: none;
+  border: none;
+  background-color: red;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.abnormal:hover {
+  background-color: green;
+}
